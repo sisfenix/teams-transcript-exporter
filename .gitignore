@@ -1,0 +1,102 @@
+# Arquivos de configuração local
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Credenciais e segredos
+secrets/
+credentials/
+*.secret
+*.secrets
+*.token
+*.key
+*.pem
+*.pfx
+*.p12
+*.cer
+*.crt
+
+# Transcrições e arquivos exportados
+transcripts/
+transcricoes/
+output/
+exports/
+*.vtt
+*.srt
+
+# Arquivos com possíveis dados exportados
+*.csv
+*.json
+*.txt
+*.docx
+
+# Logs
+logs/
+*.log
+
+# Arquivos temporários
+temp/
+tmp/
+*.tmp
+*.temp
+*.bak
+*.old
+
+# PowerShell
+*.clixml
+*.ps1xml.user
+*.psd1.user
+*.psm1.user
+
+# Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.example.json
+
+# Visual Studio
+.vs/
+
+# JetBrains
+.idea/
+
+# Sistema operacional - Windows
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Sistema operacional - macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Sistema operacional - Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# Arquivos compactados
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+
+# Cobertura e testes
+coverage/
+TestResults/
+*.trx
+
+# Arquivos de build ou publicação
+bin/
+obj/
+dist/
+build/
+publish/
+
+# Histórico do PowerShell
+ConsoleHost_history.txt
